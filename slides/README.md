@@ -4,6 +4,7 @@
 
 | Presentation | Materials |
 | --- | --- |
+| [SAST or AI Agents? What 108 Real Vulnerabilities Say](sast-or-ai-agents/) | [PDF](sast-or-ai-agents/editions/2026-12-08-snyk-in-30/slides.pdf) |
 | [From Second Brain to AI Chief-of-Staff](from-second-brain-to-ai-chief-of-staff/) | [PDF](from-second-brain-to-ai-chief-of-staff/slides.pdf) |
 | [Your AI Agent Installed Malware Because a SKILL.md Told It To](https://lirantal.github.io/talks/your-ai-agent-installed-malware/) | [Source](your-ai-agent-installed-malware/) |
 | [Friend or Foe? TypeScript Security Fallacies](https://lirantal.github.io/talks/typescript-security-fallacies/) | [Source](typescript-security-fallacies/) |
